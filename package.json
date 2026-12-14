@@ -1,0 +1,1 @@
+{"description":"Savini Nisansala — script writer portfolio. Vite + vanilla JavaScript + plain CSS + HTML. Writing only: no editing, no video editing, no showreel.","devDependencies":{"vite":"^6.0.0"},"name":"savini-nisansala-script-writer","private":true,"scripts":{"build":"vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0"}

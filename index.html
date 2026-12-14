@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Savini Nisansala — Multimedia Undergraduate & Creative Content Developer. Creative writing, scriptwriting, video production, visual storytelling and digital content development.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Savini Nisansala — Multimedia &amp; Creative Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,800;1,600;1,800&display=swap" rel="stylesheet">
+</head>
+<body>
+<canvas id="aurora-canvas" aria-hidden="true"></canvas>
+<canvas id="stars-canvas" aria-hidden="true"></canvas>
+<nav aria-label="Main">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top">Savini<span>.</span><small>Multimedia &amp; Creative</small></a>
+    <div class="nav-links">
+      <a href="#top">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Projects</a>
+      <a href="#writing">Creative Writing</a>
+      <a href="#multimedia">Multimedia</a>
+      <a href="#experience">Experience</a>
+      <a href="#certificates">Certificates</a>
+      <a class="keep" href="#contact">Contact</a>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle light and dark theme">☾</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="name-line">SAVINI NISANSALA — MULTIMEDIA UNDERGRADUATE &amp; CREATIVE CONTENT DEVELOPER</p>
+        <h1>Creativity begins with an <em>idea.</em> Stories bring it to life.</h1>
+        <span class="pill"><b>Creative Portfolio.</b> Scriptwriting · Video Production · Visual Storytelling · Digital Content</span>
+        <p class="type-line" aria-live="polite"><span id="typeText"></span><span class="caret" aria-hidden="true"></span></p>
+        <p class="hero-sub">Creative writing, multimedia production, visual storytelling and digital content development — combining strong narrative craft with hands-on video, design and production workflows.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#work">Explore Projects ↓</a>
+          <a class="btn" href="#writing">Creative Writing</a>
+          <a class="btn gold" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="/hero.webp" alt="Illustration of annotated script pages, a fountain pen and a typewriter in warm red and gold light" width="1920" height="1280">
+        <div class="script-card" aria-label="Creative portfolio excerpt">
+          <p class="scene">SCENE 01 — IDEA TO SCREEN</p>
+          <p>A concept on paper. A lens in motion. Every frame begins with a story worth telling.</p>
+          <p class="char">SAVINI NISANSALA</p>
+          <p style="text-align:center">“Words shape the vision.<br>Multimedia brings it to life.”</p>
+          <p class="note">↳ writing · production · visual design.</p>
+        </div>
+      </div>
+    </div>
+    <div class="stats" id="stats">
+      <div class="stat"><b><span data-count="7">7</span></b><span>Selected Creative &amp; Media Projects</span></div>
+      <div class="stat"><b><span data-count="3">3</span><i>mo</i></b><span>Government Film Unit (GFU) Training</span></div>
+      <div class="stat"><b><span>3.86</span></b><span>GPA — Diploma in IT (Merit Pass)</span></div>
+      <div class="stat"><b><span data-count="7">7</span><i>+</i></b><span>Editing, Design &amp; Production Tools</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee"></div>
+</div>
+
+<main>
+<section class="arc-band" id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker">01 — About Me</p>
+        <h2>Storyteller, <em>creator</em> &amp; multimedia undergraduate.</h2>
+      </div>
+    </div>
+    <div class="about-me reveal">
+      <div class="about-col about-left">
+        <p class="about-eyebrow">Multimedia Undergraduate &amp; Creative Content Developer</p>
+        <p class="about-bio">I'm <strong>Savini Nisansala</strong>, an undergraduate pursuing a <strong>BTech in Multimedia &amp; Web Technology</strong> at the University of Vocational Technology (UoVT), Rathmalana. Passionate about creative writing and multimedia production, I bridge storytelling with hands-on video production, post-production, and visual design.</p>
+        <p class="about-bio" style="margin-top:-14px">My background includes a <strong>3-month training experience at the Government Film Unit (GFU), Sri Lanka</strong> in video production and post-production, alongside active leadership as <strong>Secretary of the Vividra Media Club – UoVT</strong>.</p>
+        <p class="about-eyebrow">Core Focus Areas</p>
+        <ul class="about-list">
+          <li>Creative writing, scriptwriting &amp; digital content development</li>
+          <li>Video production, editing &amp; post-production workflows</li>
+          <li>3-month Government Film Unit (GFU) studio &amp; media training</li>
+          <li>Leadership, event coordination &amp; media communication</li>
+          <li>Graphic design, photography &amp; visual storytelling</li>
+        </ul>
+        <p class="about-eyebrow">Languages</p>
+        <p class="about-lang">Sinhala · English</p>
+        <div class="about-actions">
+          <button type="button" class="about-cv-link" data-cv-action="download"><span aria-hidden="true">↓</span> Download CV</button>
+          <button type="button" class="about-cv-link" data-cv-action="view">View CV <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <figure class="about-portrait">
+        <img src="/savini-photo.jpg" alt="Portrait photo of Savini Nisansala" onerror="this.classList.add('is-missing');this.nextElementSibling.style.display='flex';">
+        <div class="photo-fallback" style="display:none" aria-hidden="true"><span class="photo-initials">SN</span><span class="photo-add">Add Savini's photo here</span></div>
+      </figure>
+      <div class="about-col about-right">
+        <div class="about-block">
+          <p class="about-eyebrow">Undergraduate Degree</p>
+          <h3>B.Tech Hons</h3>
+          <p class="about-sub">Multimedia &amp; Web Technology</p>
+          <p class="about-meta">University of Vocational Technology (UoVT) · Present</p>
+        </div>
+        <div class="about-block">
+          <p class="about-eyebrow">Production Experience</p>
+          <h3>GFU Sri Lanka</h3>
+          <p class="about-sub">Trainee – Video Production &amp; Post-Production</p>
+          <p class="about-meta">Government Film Unit · Jan 2025 – Mar 2025 (3 Months)</p>
+        </div>
+        <div class="about-block">
+          <p class="about-eyebrow">Leadership</p>
+          <h3>Vividra Media</h3>
+          <p class="about-sub">Secretary – Vividra Media Club (UoVT)</p>
+          <p class="about-meta">Leadership · Event Coordination · Media Communication</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker">02 — Selected Projects</p>
+        <h2>Scripts, <em>visuals</em> &amp; productions.</h2>
+        <p class="lede">Selected work across Creative Writing &amp; Scriptwriting, Video Production, and Graphic Design. Open any project card to view the concept and creative breakdown.</p>
+      </div>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter projects by discipline"></div>
+    <div class="work-grid" id="workGrid"></div>
+  </div>
+</section>
+
+<section class="arc-band" id="arc">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker">03 — Creative Process &amp; Story Arc</p>
+        <h2>Hook. Tension. Twist. <em>Payoff.</em></h2>
+        <p class="lede">Every promotional video, campaign caption, or narrative piece starts with a deliberate four-beat structure before production begins.</p>
+      </div>
+    </div>
+    <div class="arc-steps" id="arcSteps" role="group" aria-label="Story arc beats"></div>
+    <div class="arc-panel">
+      <div class="arc-copy">
+        <h3 id="arcTitle"></h3>
+        <p id="arcBody"></p>
+        <div class="arc-meter" aria-hidden="true"><i id="arcMeterFill"></i></div>
+        <p class="arc-meter-label" id="arcMeterLabel"></p>
+        <button class="btn" id="arcNext" type="button">Next beat →</button>
+      </div>
+      <div class="paper" id="arcPaper" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="retention">
+  <div class="wrap chart-grid">
+    <div class="reveal">
+      <p class="kicker">04 — Audience Engagement</p>
+      <h2>Stories built to <em>hold</em> attention.</h2>
+      <p class="lede">Whether writing a promotional script, a social media article, or editing a music video, pacing and narrative structure decide whether an audience stays to the end.</p>
+      <p class="lede">Select a format to view how pacing shapes viewer retention.</p>
+    </div>
+    <div class="chart-box reveal">
+      <svg viewBox="0 0 560 300" role="img" aria-label="Illustrative audience retention curves for YouTube, Shorts and Reels">
+        <g stroke="var(--line)" stroke-width="1">
+          <line x1="50" y1="30" x2="50" y2="260"/><line x1="50" y1="260" x2="530" y2="260"/>
+          <line x1="50" y1="87" x2="530" y2="87" stroke-dasharray="4 5"/>
+          <line x1="50" y1="145" x2="530" y2="145" stroke-dasharray="4 5"/>
+          <line x1="50" y1="202" x2="530" y2="202" stroke-dasharray="4 5"/>
+        </g>
+        <g fill="var(--muted)" font-family="Courier Prime, monospace" font-size="12">
+          <text x="8" y="34">100%</text><text x="18" y="91">75%</text><text x="18" y="149">50%</text><text x="18" y="206">25%</text>
+          <text x="50" y="284">HOOK</text><text x="250" y="284">TENSION</text><text x="395" y="284">TWIST</text><text x="478" y="284">PAYOFF</text>
+        </g>
+        <path id="line-youtube" d="M50,38 C140,52 200,86 270,104 C340,122 400,116 450,132 C485,143 510,150 530,156" fill="none" stroke="#ff4b2e" stroke-width="3.5" stroke-linecap="round"/>
+        <path id="line-shorts" d="M50,34 C120,44 180,64 250,80 C330,98 400,92 455,104 C490,112 512,118 530,122" fill="none" stroke="#e9b44c" stroke-width="3.5" stroke-linecap="round"/>
+        <path id="line-reels" d="M50,42 C130,60 195,98 265,118 C335,138 400,134 452,148 C488,158 512,164 530,168" fill="none" stroke="#37c8b4" stroke-width="3.5" stroke-linecap="round"/>
+      </svg>
+      <div class="legend" id="chartLegend" role="group" aria-label="Highlight a platform"></div>
+      <p class="chart-read" id="chartRead"></p>
+    </div>
+  </div>
+</section>
+
+<section class="lab-band" id="writing">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker">05 — Creative Writing</p>
+        <h2>Words, <em>scripts</em> &amp; storytelling.</h2>
+        <p class="lede">Promotional video scripts, event captions, and social media articles written for university events, campaigns, and community moments.</p>
+      </div>
+    </div>
+    <div class="lab-grid">
+      <div class="panel reveal">
+        <h3>Featured Creative Writing</h3>
+        <p class="sub">Select a piece below to read the full excerpt or copy the text.</p>
+        <div class="tabs" id="scriptTabs" role="group" aria-label="Choose a creative writing piece"></div>
+        <pre class="script-pre" id="scriptPre"></pre>
+        <div class="script-foot">
+          <button class="btn" id="copyScript" type="button">Copy text</button>
+          <span class="meta" id="scriptMeta"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="multimedia">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker">06 — Multimedia, Skills &amp; Tools</p>
+        <h2>From page to <em>production.</em></h2>
+        <p class="lede">A multidisciplinary toolkit combining creative writing, multimedia production, and industry-standard editing and design software.</p>
+      </div>
+    </div>
+    <div class="skills-grid">
+      <article class="skill-card reveal">
+        <p class="skill-kicker">01 · Narrative &amp; Copy</p>
+        <h3>Creative Skills</h3>
+        <p class="skill-desc">Crafting clear, engaging narratives for video, events, and digital platforms.</p>
+        <ul class="skill-tags">
+          <li>Creative Writing</li>
+          <li>Scriptwriting</li>
+          <li>Storytelling</li>
+          <li>Content Development</li>
+          <li>Social Media Content Writing</li>
+        </ul>
+      </article>
+      <article class="skill-card reveal">
+        <p class="skill-kicker">02 · Production &amp; Visuals</p>
+        <h3>Multimedia Skills</h3>
+        <p class="skill-desc">Hands-on visual storytelling from camera framing and shooting to final edit and design.</p>
+        <ul class="skill-tags">
+          <li>Videography</li>
+          <li>Video Editing</li>
+          <li>Photography</li>
+          <li>Graphic Design</li>
+          <li>Visual Storytelling</li>
+        </ul>
+      </article>
+      <article class="skill-card reveal">
+        <p class="skill-kicker">03 · Production Suite</p>
+        <h3>Software &amp; Tools</h3>
+        <p class="skill-desc">Practical proficiency across video post-production, digital illustration, and UI/graphic design.</p>
+        <ul class="skill-tags">
+          <li>Adobe Premiere Pro</li>
+          <li>DaVinci Resolve</li>
+          <li>CapCut</li>
+          <li>Adobe Photoshop</li>
+          <li>Canva</li>
+          <li>Krita</li>
+          <li>Figma</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="arc-band" id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker">07 — Experience &amp; Education</p>
+        <h2>Hands-on <em>training</em> &amp; leadership.</h2>
+        <p class="lede">Industry production experience, university media leadership, and academic grounding in multimedia and information technology.</p>
+      </div>
+    </div>
+    <div class="exp-edu-grid">
+      <div class="exp-col">
+        <p class="about-eyebrow">Experience</p>
+        <div class="timeline-list">
+          <article class="timeline-card reveal">
+            <div class="timeline-head">
+              <span class="timeline-date">January 2025 – March 2025</span>
+              <span class="timeline-badge">3 Months</span>
+            </div>
+            <h3>Government Film Unit (GFU), Sri Lanka</h3>
+            <p class="timeline-role">Trainee – Video Production &amp; Post-Production</p>
+            <ul class="timeline-points">
+              <li>Editing and Post-production</li>
+              <li>Digital Asset Management</li>
+              <li>Studio, Camera and Sound Workflows</li>
+            </ul>
+          </article>
+          <article class="timeline-card reveal">
+            <div class="timeline-head">
+              <span class="timeline-date">University Leadership</span>
+              <span class="timeline-badge">Media Club</span>
+            </div>
+            <h3>Vividra Media Club – UoVT</h3>
+            <p class="timeline-role">Secretary</p>
+            <ul class="timeline-points">
+              <li>Leadership</li>
+              <li>Event Coordination</li>
+              <li>Content Development</li>
+              <li>Media Communication</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+
+      <div class="edu-col">
+        <p class="about-eyebrow">Education</p>
+        <div class="timeline-list">
+          <article class="timeline-card reveal">
+            <div class="timeline-head">
+              <span class="timeline-date">Undergraduate · Present</span>
+              <span class="timeline-badge">Degree</span>
+            </div>
+            <h3>Bachelor of Technology in Multimedia &amp; Web Technology</h3>
+            <p class="timeline-role">University of Vocational Technology (UoVT)</p>
+            <p class="timeline-note">Focused on multimedia production, digital storytelling, web technologies, and visual communication.</p>
+          </article>
+          <article class="timeline-card reveal">
+            <div class="timeline-head">
+              <span class="timeline-date">Completed · Merit Pass</span>
+              <span class="timeline-badge gold">GPA 3.86</span>
+            </div>
+            <h3>Diploma in Information Technology</h3>
+            <p class="timeline-role">IMBS Green Campus</p>
+            <p class="timeline-note">Graduated with a <strong>GPA of 3.86 – Merit Pass</strong>, building strong foundations in IT and digital systems.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certificates">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker">08 — Certificates &amp; Achievements</p>
+        <h2>Verified <em>milestones</em> &amp; credentials.</h2>
+        <p class="lede">Academic qualifications, cloud certifications, event appreciation, and industry training records. Preview any certificate or open and download the PDF.</p>
+      </div>
+    </div>
+    <div class="cert-grid" id="certGrid"></div>
+  </div>
+</section>
+
+<section id="interests" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker">09 — Professional Skills &amp; Areas of Interest</p>
+        <h2>Core <em>strengths</em> &amp; focus areas.</h2>
+        <p class="lede">Key disciplines I am actively developing and applying across academic, club, and creative media projects.</p>
+      </div>
+    </div>
+    <div class="services">
+      <article class="service reveal">
+        <h3>Creative Writing &amp; Scriptwriting</h3>
+        <p class="for">Promotional Videos · Events · Social Media</p>
+        <p>Crafting hooks, structured promotional scripts, event captions, and engaging social media articles.</p>
+        <ul><li>Promotional &amp; teaser video scripts</li><li>Event captions &amp; announcements</li><li>Editorial &amp; cultural social articles</li><li>Narrative treatments &amp; story outlines</li></ul>
+      </article>
+      <article class="service reveal">
+        <h3>Video Production &amp; Post-Production</h3>
+        <p class="for">Music Videos · Editing · Studio Workflows</p>
+        <p>Applying hands-on training from the Government Film Unit (GFU) in editing, framing, and post-production workflows.</p>
+        <ul><li>Music video &amp; promotional editing</li><li>Premiere Pro, DaVinci Resolve &amp; CapCut</li><li>Digital asset management</li><li>Studio, camera &amp; sound workflows</li></ul>
+      </article>
+      <article class="service reveal">
+        <h3>Graphic Design &amp; Visual Identity</h3>
+        <p class="for">Brand Logos · Social Graphics · UI</p>
+        <p>Designing brand marks, event visuals, and digital layouts using Photoshop, Canva, Krita, and Figma.</p>
+        <ul><li>Brand logo design &amp; identity</li><li>Event &amp; campaign posters</li><li>Social media visual assets</li><li>Digital layout &amp; prototyping</li></ul>
+      </article>
+      <article class="service reveal">
+        <h3>Digital Content &amp; Media Leadership</h3>
+        <p class="for">Vividra Media Club · Communication</p>
+        <p>Leading media initiatives, coordinating events, and developing cross-platform content strategies.</p>
+        <ul><li>Media club leadership &amp; coordination</li><li>Digital content development</li><li>Public relations &amp; event communication</li><li>Cloud &amp; IT fundamentals (AWS / IMBS)</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="contact-band" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <p class="kicker">10 — Contact</p>
+      <h2>Let's bring your <em>next</em> idea to life.</h2>
+      <p class="lede" style="margin-top:16px">Fill in the project brief and it formats into a ready-to-send note you can copy or email directly.</p>
+      <p class="lede">Email: <a href="mailto:savininisansala0521@gmail.com" style="color:var(--red);font-weight:700">savininisansala0521@gmail.com</a></p>
+      <p class="lede">Phone: <a href="tel:0770624419" style="color:var(--ink);font-weight:700;text-decoration:none">077 0624419</a> · Eheliyagoda, Sri Lanka</p>
+      <p class="lede">LinkedIn: <a href="https://www.linkedin.com/in/savini-nisansala-938ba839b" target="_blank" rel="noopener noreferrer" style="color:var(--teal);font-weight:700">linkedin.com/in/savini-nisansala-938ba839b</a></p>
+    </div>
+    <div class="reveal">
+      <form id="briefForm">
+        <label>Your name<input type="text" id="briefName" placeholder="e.g. Nimal Perera" maxlength="60"></label>
+        <label>Project type
+          <select id="briefType">
+            <option>Creative Writing &amp; Scriptwriting</option>
+            <option>Video Production &amp; Post-Production</option>
+            <option>Graphic Design &amp; Branding</option>
+            <option>Social Media &amp; Digital Content</option>
+          </select>
+        </label>
+        <label>What's the idea?<textarea id="briefIdea" placeholder="Project goal, audience, and the story or visual style you have in mind…" maxlength="500"></textarea></label>
+        <label>Timeline<input type="text" id="briefWhen" placeholder="e.g. next Friday" maxlength="40"></label>
+      </form>
+      <div class="brief-out" id="briefOut" aria-live="polite"></div>
+      <div class="script-foot">
+        <button class="btn primary" id="copyBrief" type="button">Copy brief</button>
+        <a class="btn" id="mailBrief" href="mailto:savininisansala0521@gmail.com">Send by email</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span><strong>Savini Nisansala</strong> — Multimedia Undergraduate &amp; Creative Content Developer.</span>
+    <span class="mono">CREATIVITY · STORYTELLING · MULTIMEDIA</span>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="icon-btn modal-close" id="modalClose" type="button" aria-label="Close project details">✕</button>
+    <p class="tag" id="modalTag"></p>
+    <h3 id="modalTitle"></h3>
+    <p id="modalLogline"></p>
+    <ul class="beats" id="modalBeats"></ul>
+    <div class="paper" id="modalExcerpt"></div>
+    <p class="work-meta" id="modalMeta" style="margin-top:18px"></p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
